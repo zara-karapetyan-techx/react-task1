@@ -1,0 +1,34 @@
+.profile-card {
+  border: 1px solid #5d5d5e;
+  border-radius: 12px;
+  padding: 12px;
+  background: #f7f5f5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.profile-card:hover {
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+}
+
+.profile-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+}
+
+.profile-card h3 {
+  font-size: 1rem;
+  text-align: center;
+}
+
+.profile-card p {
+  font-size: 0.9rem;
+  color: #64748b;
+  text-align: center;
+}
